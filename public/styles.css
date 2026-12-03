@@ -460,6 +460,53 @@ p {
   font-size: 14px;
 }
 
+.site-footer a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer a:hover {
+  color: var(--accent);
+}
+
+/* Legal / Prose Page */
+.prose-section {
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.prose-card {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.prose-meta {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.prose-card h2 {
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+.prose-card p {
+  color: var(--text-muted);
+}
+
+.prose-back {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
 /* Back to Top */
 .back-to-top {
   position: fixed;
@@ -557,6 +604,10 @@ p {
 
   .support-banner {
     padding: 36px 20px;
+  }
+
+  .prose-card {
+    padding: 24px 20px;
   }
 
   .back-to-top {
