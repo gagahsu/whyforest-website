@@ -15,5 +15,5 @@
 - [x] inline style 抽成 CSS
 - [x] 第 7 集封面是英文版，確認是否換中文
 - [ ] 決定中英文版本的網站架構
-- [ ] SEO：OG 圖、favicon、sitemap
+- [ ] SEO：確認正式網域後補上 `sitemap.xml` 與絕對網址 `og:url`／`og:image`／`canonical`（favicon、1200×630 OG 圖、基本 OG/Twitter 標籤、`robots.txt` 已完成）
 - [x] 主標題在部分寬度會斷在「為什／麼」，調整字級或斷行
