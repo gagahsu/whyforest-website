@@ -118,7 +118,8 @@ p {
   align-items: center;
 }
 
-.site-nav a:hover {
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
   color: var(--accent);
 }
 
@@ -279,6 +280,10 @@ p {
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.page-intro {
+  padding-top: 32px;
 }
 
 .section-title {
