@@ -345,6 +345,13 @@ p {
   border-radius: var(--radius-md);
 }
 
+.book-cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
 .card-title {
   font-size: 19px;
 }
