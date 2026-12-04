@@ -6,9 +6,11 @@
     python3 -m http.server 8000 -d public
 開啟 http://localhost:8000
 
-## 部署（Cloudflare Workers Static Assets）
-    npx wrangler login
-    npx wrangler deploy
+## 部署（Cloudflare Pages）
+- **自動部署（建議）**：於 Cloudflare Dashboard 連結 GitHub repo（`main` 分支），Build command 留空、Build output directory 設為 `public`。之後每次 `git push`（包含更新圖片或著色圖）會自動重建部署。
+- **手動 CLI 部署**：
+      npx wrangler login
+      npx wrangler pages deploy public --project-name=why-forest
 部署前請先完成 docs/TODO.md 的「上線前必做」。
 
 ## 結構
