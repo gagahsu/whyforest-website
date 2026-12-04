@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全部集數｜為什麼森林</title>
+  <meta name="description" content="《為什麼森林》第 1 季中文與英文睡前故事完整集數列表，支援 SoundOn、Spotify、YouTube 與 Apple Podcasts 收聽。">
+  <meta name="theme-color" content="#0b1636">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="為什麼森林">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="全部集數｜為什麼森林">
+  <meta property="og:description" content="《為什麼森林》第 1 季中文與英文睡前故事完整集數列表，支援 SoundOn、Spotify、YouTube 與 Apple Podcasts 收聽。">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="全部集數｜為什麼森林">
+  <meta name="twitter:description" content="《為什麼森林》第 1 季中文與英文睡前故事完整集數列表，支援 SoundOn、Spotify、YouTube 與 Apple Podcasts 收聽。">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Nunito+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="container site-header">
+    <a class="brand" href="index.html">為什麼<span class="brand-accent">森林</span></a>
+    <nav class="site-nav" aria-label="主導覽">
+      <a href="episodes.html" aria-current="page">聽故事</a>
+      <a href="free.html">免費素材</a>
+      <a href="index.html#books">繪本</a>
+      <a href="index.html#support">支持我們</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section page-intro">
+      <span class="badge">聽故事</span>
+      <h1 class="section-title">全部集數</h1>
+      <p class="section-lead">第 1 季共 13 個睡前「為什麼」故事，提供中文與英文兩種版本。</p>
+      <div class="lang-tabs" role="tablist" aria-label="故事語言">
+        <button type="button" class="lang-tab is-active" role="tab" aria-selected="true" data-lang="zh-TW">中文故事 <span class="count-label">13 集</span></button>
+        <button type="button" class="lang-tab" role="tab" aria-selected="false" data-lang="en">English <span class="count-label">13 集</span></button>
+        <button type="button" class="lang-tab" role="tab" aria-selected="false" data-lang="all">全部 <span class="count-label">26 集</span></button>
+      </div>
+    </section>
+
+    <section class="container section support-section episodes-list-section">
+      <div id="episode-grid" class="card-grid" data-default-lang="zh-TW"></div>
+      <a class="btn btn-secondary prose-back" href="index.html">← 回到首頁</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    為什麼森林｜<a href="mailto:learning.sharing.samson@gmail.com">learning.sharing.samson@gmail.com</a>｜<a href="privacy.html">隱私權政策</a>
+  </footer>
+
+  <a id="back-to-top" class="back-to-top" hidden href="#top" aria-label="回到最上面" title="回到最上面">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </a>
+
+  <script src="episodes-data.js"></script>
+  <script src="episodes-ui.js"></script>
+  <script>
+    const btn = document.getElementById('back-to-top');
+    const toggleBackToTop = () => {
+      btn.hidden = window.scrollY <= 400;
+    };
+    toggleBackToTop();
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+  </script>
+</body>
+</html>
