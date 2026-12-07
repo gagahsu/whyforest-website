@@ -694,3 +694,7 @@ p {
     bottom: 16px;
   }
 }
+
+.book-grid > [hidden] {
+  display: none;
+}
